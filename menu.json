@@ -1,10 +1,15 @@
 {
   "headline": "Home",
-  "action": "link:http://192.168.0.232:8096",
+  "action": "link:http://192.168.0.232:8000/tv/",
   "menu": [
     {
-      "label": "Jellyfin",
+      "label": "Jellyfin (bridge)",
       "icon": "movie",
+      "action": "link:http://192.168.0.232:8000/tv/"
+    },
+    {
+      "label": "Jellyfin (original web UI)",
+      "icon": "web",
       "action": "link:http://192.168.0.232:8096"
     }
   ]
